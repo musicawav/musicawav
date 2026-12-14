@@ -1,0 +1,16 @@
+#EXTM3U
+# Radios de varios países para el botón «Radio» de MAGIS LITE.
+# Súbelo a  https://github.com/mitamos/mp3  como  radios.m3u
+# Formato igual que las demás listas: una línea #EXTINF y debajo la URL del
+# audio (sirve .m3u8, .aac o .mp3). Reemplaza o añade las que quieras; si ya
+# tienes tu lista de radios en GitHub, dime su nombre y apunto el botón a ella.
+#EXTINF:-1 tvg-chno="2001" tvg-logo="",Radio Panamericana (Bolivia)
+https://cdn.instream.audio/:9068/stream
+#EXTINF:-1 tvg-chno="2002" tvg-logo="",Los 40 (España)
+https://25603.live.streamtheworld.com/LOS40.mp3
+#EXTINF:-1 tvg-chno="2003" tvg-logo="",La Mega (Colombia)
+https://playerservices.streamtheworld.com/api/livestream-redirect/LA_MEGA.mp3
+#EXTINF:-1 tvg-chno="2004" tvg-logo="",Radio Disney (Argentina)
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_DISNEYAAC.aac
+#EXTINF:-1 tvg-chno="2005" tvg-logo="",Exa FM (México)
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHEXA_FMAAC.aac
