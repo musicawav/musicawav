@@ -1,0 +1,27 @@
+#EXTM3U
+# ESPN y DSports GRATIS (tvlibre) para ponerlos en todos los países.
+# Es la MISMA fuente libre a la que Epic+ cae cuando no tiene su servidor
+# privado (capturado 2026-12-14: ESPN -> 9.ftlly.com/espn/mono.m3u8).
+# Súbelo a  https://github.com/mitamos/mp3  como  deportesgratis.m3u
+#EXTINF:-1 tvg-chno="1" tvg-logo="",ESPN
+https://tvf90.com/canal.php?stream=espn
+#EXTINF:-1 tvg-chno="2" tvg-logo="",ESPN 2
+https://tvf90.com/canal.php?stream=espn2
+#EXTINF:-1 tvg-chno="3" tvg-logo="",ESPN 3
+https://tvf90.com/canal.php?stream=espn3
+#EXTINF:-1 tvg-chno="4" tvg-logo="",ESPN 4
+https://tvf90.com/canal.php?stream=espn4
+#EXTINF:-1 tvg-chno="5" tvg-logo="",ESPN 5
+https://tvf90.com/canal.php?stream=espn5
+#EXTINF:-1 tvg-chno="6" tvg-logo="",ESPN 6
+https://tvf90.com/canal.php?stream=espn6
+#EXTINF:-1 tvg-chno="7" tvg-logo="",ESPN 7
+https://tvf90.com/canal.php?stream=espn7
+#EXTINF:-1 tvg-chno="8" tvg-logo="",ESPN Premium
+https://tvf90.com/canal.php?stream=espnpremium
+#EXTINF:-1 tvg-chno="9" tvg-logo="",DSports
+https://tvf90.com/canal.php?stream=dsports
+#EXTINF:-1 tvg-chno="10" tvg-logo="",DSports 2
+https://tvf90.com/canal.php?stream=dsports2
+#EXTINF:-1 tvg-chno="11" tvg-logo="",DSports+
+https://tvf90.com/canal.php?stream=dsportsplus
