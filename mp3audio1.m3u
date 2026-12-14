@@ -1,0 +1,49 @@
+#EXTM3U
+#EXTINF:-1 tvg-chno="1201" tvg-logo="",ESPN
+https://tvf90.com/canal.php?stream=espn
+#EXTINF:-1 tvg-chno="1202" tvg-logo="",ESPN 2
+https://tvf90.com/canal.php?stream=espn2
+#EXTINF:-1 tvg-chno="1203" tvg-logo="",ESPN 3
+https://tvf90.com/canal.php?stream=espn3
+#EXTINF:-1 tvg-chno="1204" tvg-logo="",ESPN 4
+https://tvf90.com/canal.php?stream=espn4
+#EXTINF:-1 tvg-chno="1205" tvg-logo="",ESPN 5
+https://tvf90.com/canal.php?stream=espn5
+#EXTINF:-1 tvg-chno="1206" tvg-logo="",ESPN 6
+https://tvf90.com/canal.php?stream=espn6
+#EXTINF:-1 tvg-chno="1207" tvg-logo="",ESPN 7
+https://tvf90.com/canal.php?stream=espn7
+#EXTINF:-1 tvg-chno="1208" tvg-logo="",DSports+
+https://tvf90.com/canal.php?stream=dsportsplus
+#EXTINF:-1 tvg-chno="1209" tvg-logo="",DSports
+https://tvf90.com/canal.php?stream=dsports
+#EXTINF:-1 tvg-chno="1210" tvg-logo="",DSports 2
+https://tvf90.com/canal.php?stream=dsports2
+#EXTINF:-1 tvg-chno="1211" tvg-logo="",ESPN Premium
+https://tvf90.com/canal.php?stream=espnpremium
+#EXTINF:-1 tvg-chno="1212" tvg-logo="https://rsoinrbinevu.sk2udp5ku.com/public/images/abbec7ee-bf52-46e8-afe4-954147f411b5.png",Unitel
+portal:cyx-UnitelHD
+#EXTINF:-1 tvg-chno="1213" tvg-logo="https://rsoinrbinevu.sk2udp5ku.com/public/images/9f13553c-7158-4a63-a92b-aa1892b3fd7f.png",Unitel HD+
+portal:cyx_4D28A40F26274644F45
+#EXTINF:-1 tvg-chno="1214" tvg-logo="https://rsoinrbinevu.sk2udp5ku.com/public/images/6e0b04ff-8d80-489c-bc99-250cce23676d.jpg",Red Uno
+portal:cyx_80625311981373264109618962
+#EXTINF:-1 tvg-chno="1215" tvg-logo="https://rsoinrbinevu.sk2udp5ku.com/public/images/ec0303c1-7cb2-4467-8d4b-94e396b332e8.png",Bolivisión
+portal:cyx-BolivisionHD
+#EXTINF:-1 tvg-chno="1216" tvg-logo="https://rsoinrbinevu.sk2udp5ku.com/public/images/4598e7fc-294c-458a-a348-e13927024f09.png",ATB
+portal:cyx-ATB
+#EXTINF:-1 tvg-chno="1217" tvg-logo="https://rsoinrbinevu.sk2udp5ku.com/public/images/664266dd-2c88-4105-8e10-bb540634e1a8.png",Bolivia TV
+portal:cyx-BoliviaTVHD
+#EXTINF:-1 tvg-chno="1218" tvg-logo="https://rsoinrbinevu.sk2udp5ku.com/public/images/6b6f609c-70b8-4ebf-9643-4338dfad4e3d.png",Gigavisión
+portal:cyx_5934381613380636308001
+#EXTINF:-1 tvg-chno="1219" tvg-logo="https://rsoinrbinevu.sk2udp5ku.com/public/images/103f933e-85fe-4db5-b2c2-f220c2863ef0.png",Cadena A
+portal:cyx_64008495973091196420301911
+#EXTINF:-1 tvg-chno="1220" tvg-logo="https://rsoinrbinevu.sk2udp5ku.com/public/images/bc790fc7-747d-4141-a1ad-507f9ad0f675.png",RTP
+portal:cyx_RTP☆
+#EXTINF:-1 tvg-chno="1221" tvg-logo="",Entel Gol
+https://tvf90.com/canal.php?stream=entelgol
+#EXTINF:-1 tvg-chno="1222" tvg-logo="",Entel Gol Plus
+https://tvf90.com/canal.php?stream=entelgolplus
+#EXTINF:-1 tvg-chno="1223" tvg-logo="",Entel Plus
+https://tvf90.com/canal.php?stream=entelplus
+#EXTINF:-1 tvg-chno="1224" tvg-logo="",Fútbol Canal
+https://tvf90.com/canal.php?stream=futbolcanal
